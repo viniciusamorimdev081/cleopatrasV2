@@ -1,0 +1,62 @@
+#dobra-3{
+    /* background-image: url(../../img/testeback.png); */
+    background-size: 30%;
+}
+#dobra-3 h2{
+    font-family: 'Cormorant Garamond';
+    font-weight: 200;
+    font-size: 50px;
+    line-height: 45px;
+}
+.grid-sobra-3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.txt-dobra-3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+}
+
+.info-dobra-3{
+    border: solid 1px #a8792da9;
+    padding: 10px 20px;
+    color: white;
+    width: fit-content;
+    font-weight: 300;
+    font-size: 12px;
+    display: block;
+    text-transform: uppercase;
+    background: transparent;
+    backdrop-filter: blur(2px);
+}
+
+.info-dobra-3 span{
+    color: #e4c893;
+    font-size: 15px;
+}
+
+#dobra-3 button{
+    background: var(--gd-dourado);
+    border: none;
+    padding: 15px 50px;
+    width: fit-content;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+}
+
+.txt-dobra-3 p {
+    font-weight: 300;
+    line-height: 30px;
+    color: #e4c893;;
+}
+
+.destaque-p{
+    font-weight: bold;
+    color: #f0e7d6;
+}

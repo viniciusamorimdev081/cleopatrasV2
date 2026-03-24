@@ -1,0 +1,79 @@
+
+
+:root {
+  --bg-principal: #000;
+  --bg-secundario: #dedede;
+
+  --dourado-1: #a8782d;
+  --dourado-2: #c7a76a;
+  --gd-dourado: linear-gradient(to left, var(--dourado-1), var(--dourado-2))
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background: var(--bg-principal);
+    color: white;
+}
+
+.span-info{
+    border: solid 1px #a8792da9;
+    padding: 10px 20px;
+    color: white;
+    width: fit-content;
+    margin: 0 auto;
+    font-weight: 300;
+    font-size: 12px;
+    margin: 0 auto;
+    display: block;
+    text-transform: uppercase;
+    background: transparent;
+    backdrop-filter: blur(2px);
+
+}
+
+.span-info span{
+    color: #c7a76a;
+    font-size: 15px;
+}
+
+.txt-destaque{
+    font-weight: bold;
+    background: var(--gd-dourado);
+    color: transparent;
+    background-clip: text;
+
+}
+
+.txt-degrade{
+    background: var(--gd-dourado);
+    color: transparent;
+    background-clip: text;
+
+}
+
+.suave-01{
+    color: var(--dourado-2);
+    font-size: 12px;
+}
+
+.suave-02{
+    color: var(--dourado-2);
+    font-size: 22px;
+    font-family: 'Cormorant Garamond';
+}
+
+
+section{
+    padding: 50px 10% 0 10%;
+}
+
+.back-4-5{
+    background-image: url(../../img/back45.png);
+    background-size: 100%;
+}

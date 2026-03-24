@@ -1,0 +1,50 @@
+
+  /* FOR WHO */
+  .forwho-section {
+    background: var(--warm-dark);
+    border-bottom: 1px solid var(--border);
+    padding: clamp(60px, 8vw, 120px) clamp(20px, 5vw, 80px);
+  }
+
+  .forwho-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+
+  .forwho-col h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 28px;
+  }
+
+  .forwho-col.yes h3 { color: var(--gold); }
+  .forwho-col.no h3 { color: rgba(255,255,255,0.4); }
+
+  .forwho-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .forwho-list li {
+    display: flex;
+    gap: 14px;
+    font-size: 16px;
+    line-height: 1.5;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(201,169,110,0.06);
+  }
+
+  .forwho-list li:last-child { border-bottom: none; }
+
+  .forwho-col.yes .forwho-list li { color: var(--text-muted); }
+  .forwho-col.no .forwho-list li { color: rgba(255,255,255,0.3); }
+
+  .yes-mark { color: var(--gold); flex-shrink: 0; }
+  .no-mark { color: rgba(255,255,255,0.2); flex-shrink: 0; }

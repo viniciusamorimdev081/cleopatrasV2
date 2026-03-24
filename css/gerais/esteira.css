@@ -1,0 +1,53 @@
+.marquee {
+  border-top: 1px solid #c7a66a74;
+  border-bottom: 1px solid #c7a66a85;
+  width: 100%;
+  overflow: hidden;
+  user-select: none;
+  display: flex;
+  background: black;
+  color: white; /* ou a cor que preferir */
+  padding: 20px 0;
+
+  /* display: none; */
+}
+
+.marquee-content {
+  display: flex;
+  flex-direction: row;
+  /* Ajuste os segundos (30s) para ficar mais rÃ¡pido ou devagar */
+  animation: scroll 150s linear infinite;
+}
+
+.marquee-group {
+  margin-left: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  /* Isso garante que o grupo nÃ£o encolha e mantenha o tamanho dos itens */
+  flex-shrink: 0; 
+  /* min-width: 100%; */
+  gap: 25px; /* EspaÃ§o entre os itens */
+}
+
+.marquee-group span{
+    display: flex;
+}
+
+.icon-esterira{
+  color: #c7a66a;
+  font-size: 20px;
+}
+
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    /* Ele move exatamente o tamanho de UM grupo. 
+       No momento que o Grupo 1 sai, o Grupo 2 jÃ¡ preencheu o lugar dele. */
+    transform: translateX(-100%);
+  }
+}

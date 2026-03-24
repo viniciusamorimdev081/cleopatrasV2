@@ -1,0 +1,20 @@
+/*CONFIGURAÇÕES GERAIS*/    
+@import url('gerais/esteira.css');
+@import url('gerais/fontes.css');
+@import url('gerais/ceu.css');
+@import url('gerais/geral.css');
+
+/*CONFIGURAÇÕES POR SECTIONS*/
+@import url('sections/header.css');
+@import url('sections/dobra-2.css');
+@import url('sections/dobra-3.css');
+@import url('sections/dobra-4.css');
+@import url('sections/dobra-5.css');
+@import url('sections/dobra-6.css');
+@import url('sections/dobra-7.css');
+@import url('sections/dobra-8.css');
+@import url('sections/cta.css');
+@import url('sections/preco.css');
+@import url('sections/footer.css');
+
+@import url('telas/responsivi.css');

@@ -1,0 +1,133 @@
+/* PRICING */
+
+    :root {
+    --gold: #C9A96E;
+    --gold-light: #E8D5A3;
+    --gold-dark: #8B6914;
+    --cream: #FAF6EF;
+    --deep: #0E0A06;
+    --warm-dark: #1A1209;
+    --wine: #6B1A2A;
+    --wine-light: #8B2438;
+    --text-light: #E8DDD0;
+    --text-muted: #A89880;
+    --border: rgba(201,169,110,0.2);
+  }
+
+  .section-tag{
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid rgba(201, 169, 110, 0.4);
+    padding: 6px 16px;
+    margin-bottom: 24px;
+  }
+  .section-title{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px;
+    font-weight: 300;
+    line-height: 50px;
+  }
+
+    .section-title em{
+      color: #C9A96E;
+    }
+
+
+  .pricing-section {
+    background: radial-gradient(ellipse 100% 70% at 50% 50%, rgba(201,169,110,0.06) 0%, transparent 70%),
+                var(--deep);
+    border-bottom: 1px solid var(--border);
+    padding: clamp(80px, 10vw, 140px) clamp(20px, 5vw, 80px);
+  }
+
+  .pricing-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .pricing-was {
+    font-size: 16px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-bottom: 8px;
+  }
+
+  .pricing-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(60px, 10vw, 110px);
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .pricing-or {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin: 16px 0;
+  }
+
+  .pricing-installments {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--text-light);
+    margin-bottom: 40px;
+  }
+
+  .pricing-breakdown {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+
+  .pricing-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .pricing-item .dot {
+    width: 5px;
+    height: 5px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  .guarantee-box {
+    border: 1px solid rgba(201,169,110,0.2);
+    padding: 28px 36px;
+    margin-top: 40px;
+    background: rgba(201,169,110,0.03);
+    display: inline-block;
+    max-width: 480px;
+  }
+
+  .guarantee-box p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.65;
+  }
+
+  .guarantee-box strong { color: var(--text-light); }
+
+  .card-checkout{
+    border: solid 1px #8b691452;
+    padding: 50px 0;
+    border-radius: 10px;
+    background: rgb(0, 0, 0);
+    position: relative;
+  }
+
+  .card-checkout img{
+    position: absolute;
+    top: 0;left: 0;
+    opacity: 0.5;
+  }

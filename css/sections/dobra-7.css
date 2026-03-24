@@ -1,0 +1,111 @@
+
+  /* MENTORS */
+    :root {
+    --gold: #C9A96E;
+    --gold-light: #E8D5A3;
+    --gold-dark: #8B6914;
+    --cream: #FAF6EF;
+    --deep: #0E0A06;
+    --warm-dark: #1A1209;
+    --wine: #6B1A2A;
+    --wine-light: #8B2438;
+    --text-light: #E8DDD0;
+    --text-muted: #A89880;
+    --border: rgba(201,169,110,0.2);
+  }
+  .mentors-section {
+    border-bottom: 1px solid #ffffff70;
+  }
+
+  .section-tag-mentoras{
+    font-weight: 300;
+    color: #c7a76a;;
+  }
+  .section-title-mentoras{
+    font-size: 30px;
+    font-weight: 200;
+  }
+
+  .mentoras-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 40%;
+  }
+
+  .grid-bio{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+  }
+
+
+
+  .mentor-img{
+    width: 50%;
+  }
+  .mentor-img img{
+    margin-top: 50px;
+    width: 85%;
+    border-radius: 10px;
+  }
+
+  .mentor-card {
+    padding: 48px 40px;
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+
+  .mentor-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+  }
+
+  .mentor-card:hover { border-color: rgba(201,169,110,0.5); }
+
+  .mentor-title {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .mentor-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+    line-height: 1.1;
+  }
+
+  .mentor-role {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mentor-bio {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+
+  .mentor-method {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid rgba(201,169,110,0.3);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }

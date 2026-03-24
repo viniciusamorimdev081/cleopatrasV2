@@ -1,0 +1,290 @@
+/* ============================================================
+   ESTILOS PADRÃO (TELAS GRANDES / DESKTOP)
+   Aplique aqui o design principal para monitores acima de 1200px
+   ============================================================ */
+
+/* Notebooks e Desktops menores (até 1199px) */
+@media (max-width: 1500px) {
+    section{
+        padding: 50px 5% 0 5%;
+    }
+
+    #header-txt{
+        width: 60%;
+        padding-right: 30px;
+    }
+    #header-img{
+        width: 40%;
+    }
+    #header-img img{
+        width: 100%;
+    }
+    #header-txt h1 {
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .suave-02{
+        font-size: 17px;
+    }
+
+    .subHeadLine{
+        font-size: 13px;
+    }
+
+    .card-img-header-3 {
+        right: -90px;
+    }
+    
+    .card-img-header{
+        right: -110px;
+        top: 450px;
+    }
+
+    .card-img-header-2 {
+        left: -100px;
+    }
+
+    .grid-sobra-3{
+        grid-template-columns: 60% 40%;
+    }
+
+    .img-dobra-3 img{
+        width: 100%;
+    }
+}
+
+@media (max-width: 1260px) {
+    .card-img-header{
+        top: 390px;
+    }
+}
+
+/* ============================================================
+   TABLETS E CELULARES (ABAIXO DE 1024PX)
+   ============================================================ */
+
+@media (max-width: 1024px) {
+    /* GERAL */
+    section, .pricing-section, .forwho-section, .final-cta-section {
+        padding: 60px 20px !important;
+    }
+
+    h2, .section-title, .section-title-mentoras {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+        width: 100% !important;
+        left: 0 !important;
+        transform: none !important;
+        text-align: center !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    /* HEADER */
+    header {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 60px 20px 0 !important;
+        gap: 40px !important;
+        background-size: cover !important;
+        align-items: center !important;
+    }
+
+    #header-txt {
+        width: 100% !important;
+        padding-right: 0 !important;
+        align-items: center !important;
+    }
+
+    #header-txt h1 {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .subHeadLine {
+        width: 100% !important;
+        margin: 0 auto !important;
+    }
+
+    #header-img {
+        width: 100% !important;
+        max-width: 450px !important;
+    }
+
+    #header-img img {
+        width: 100% !important;
+        border-radius: 25px;
+    }
+
+    .card-img-header, .card-img-header-2, .card-img-header-3 {
+        display: none !important;
+    }
+
+    /* DOBRA 2 - GRID */
+    .grid-dobra-2 {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .card-dobra-2 {
+        grid-column: span 1 !important;
+    }
+
+    /*faixa msg*/
+    .faixa-msg{
+        padding: 20px 20px 40px !important;
+    }
+
+    .faixa-msg span{
+        width: 100% !important;
+        font-size: 15px !important;
+    }
+    /* DOBRA 3 - CONTEXTO */
+    .grid-sobra-3 {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+
+    .txt-dobra-3 {
+        width: 100% !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .img-dobra-3 {
+        order: -1 !important;
+        text-align: center !important;
+    }
+    
+    .img-dobra-3 img {
+        max-width: 100% !important;
+    }
+
+    /* DOBRA 4 - OS 3 PILARES */
+    .grid-dobra-4 {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    .meio {
+        border-left: none !important;
+        border-right: none !important;
+        border-top: 1px #c7a66a80 solid !important;
+        border-bottom: 1px #c7a66a80 solid !important;
+        padding: 30px 20px !important;
+    }
+
+    /* DOBRA 5 - ENTREGAS */
+    .caixa-dobra-5 {
+        flex-direction: column !important;
+        gap: 30px !important;
+        align-items: center !important;
+    }
+
+    .grid-entregas-5{
+        border: none;
+    }
+
+    .grid-entregas-5, .grid-resumo-5 {
+        width: 100% !important;
+        padding: 30px 20px !important;
+    }
+
+    /* DOBRA 6 - WINE CLUB */
+    .wine-inner {
+        grid-template-columns: 1fr !important;
+        gap: 40px !important;
+        text-align: center !important;
+    }
+
+    .wine-desc {
+        font-size: 28px !important;
+    }
+
+    .wine-inner p {
+        margin: 0 auto !important;
+    }
+
+    /* DOBRA 7 - MENTORAS */
+    .grid-bio {
+        flex-direction: column-reverse !important;
+        gap: 40px !important;
+        align-items: center !important;
+    }
+
+    .mentor-img {
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .mentor-img img {
+        width: 100% !important;
+        max-width: 450px !important;
+        margin-top: 20px !important;
+    }
+
+    .mentoras-grid {
+        width: 100% !important;
+        gap: 30px !important;
+    }
+
+    .mentor-card {
+        padding: 30px 20px !important;
+    }
+
+    .mentor-name {
+        font-size: 28px !important;
+    }
+
+    /* DOBRA 8 - PARA QUEM É */
+    .forwho-inner {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+
+    /* PREÇO */
+    .pricing-main {
+        font-size: 80px !important;
+    }
+
+    .card-checkout {
+        padding: 20px 10px !important;
+        width: 100% !important;
+    }
+
+    .pricing-inner {
+        padding: 0 !important;
+    }
+
+    /* CTA FINAL */
+    .final-cta-title {
+        font-size: 30px !important;
+    }
+
+    .btn-final {
+        width: 100% !important;
+        padding: 15px 20px !important;
+        font-size: 18px !important;
+        text-align: center !important;
+    }
+}
+
+/* AJUSTES ADICIONAIS PARA CELULARES PEQUENOS */
+@media (max-width: 480px) {
+    h2, .section-title, .section-title-mentoras {
+        font-size: 26px !important;
+    }
+
+    #header-txt h1 {
+        font-size: 26px !important;
+    }
+
+    .pricing-main {
+        font-size: 80x !important;
+    }
+    
+    .mentor-name {
+        font-size: 24px !important;
+    }
+}
